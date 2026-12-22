@@ -2,8 +2,6 @@
 // Microsoft Visual C++ generated include file.
 // Used by N64SoundListTool.rc
 //
-#define IDOK                            1
-#define IDCANCEL                        2
 #define IDD_N64SOUNDLISTTOOL_DIALOG     102
 #define IDR_MAINFRAME                   128
 #define IDR_MENUMAIN                    129
@@ -22,11 +20,7 @@
 #define IDC_IMPORTCTLTBL                1002
 #define IDC_BUTTONPLAYSND               1003
 #define IDC_BUTTONTEST                  1004
-#define IDC_BUTTONPLAYSND2              1005
-#define IDC_BUTTONSTOPSOUND             1005
 #define IDC_EDITCTL                     1005
-#define IDC_EDITCTL2                    1006
-#define IDC_STATICNAME                  1006
 #define IDC_EDITTBL                     1006
 #define IDC_EDITBANKNAME                1007
 #define IDC_STATICIMPORTGROUPBOX        1008
@@ -67,9 +61,9 @@
 #define IDC_BUTTONREMOVEPREV            1043
 #define IDC_BUTTONADDPREV2              1044
 #define IDC_BUTTONREMOVEPREV2           1045
-#define IDC_CHECK1                      1046
-#define IDC_BUTTONPLAYSND3              1046
+#define IDC_BUTTONPLAYSND2              1046
 #define IDC_CHECKHALFSAMPLINGRATE       1047
+#define IDC_CHECKHALFSAMPLINGRATE2      1048
 #define IDC_EDITBENDRANGE               1050
 #define IDC_STATICBENDRANGE             1051
 #define IDC_PERCUSSIONLABEL             1054
@@ -81,35 +75,23 @@
 #define IDC_BUTTONADDINSTRUMENT         1060
 #define IDC_BUTTONDELETEINSTRUMENT      1061
 #define IDC_COMBOINSTRUMENT             1062
-#define IDC_CHECKUNKNOWNEADFLAG         1062
 #define IDC_COMBODRUM                   1063
-#define IDC_BUTTONADDPERCUSSIONBANK     1063
 #define IDC_INSTRUMENTLABEL             1064
-#define IDC_BUTTONDELETEPERCUSSIONBANK  1064
 #define IDC_DRUMLABEL                   1065
-#define IDC_BUTTONADDSFXBANK            1065
 #define IDC_LABELATTACKINSTRUMENT       1066
-#define IDC_BUTTONDELETESFXBANK         1066
 #define IDC_LABELCOARSETUNEINSTRUMENT   1067
-#define IDC_CHECKOVERRIDET1             1067
 #define IDC_LABELFINETUNEINSTRUMENT     1068
 #define IDC_LABELDECAYTIMEINSTRUMENT    1069
 #define IDC_LABELRELEASETIMEINSTRUMENT  1070
 #define IDC_LABELUNKNOWNINSTRUMENT1     1071
 #define IDC_LABELUNKNOWNINSTRUMENT2     1072
 #define IDC_EDITCOARSETUNEINSTRUMENT    1074
-#define IDC_EDITFINETUNEINSTRUMENT2     1075
 #define IDC_BUTTONKONAMIADSRBUTTON      1075
 #define IDC_EDITATTACKTIMEINSTRUMENT    1076
-#define IDC_T1GROUPLABEL                1076
 #define IDC_EDITDECAYTIMEINSTRUMENT     1077
-#define IDC_T1INDEXLABEL                1077
 #define IDC_EDITRELEASETIMEINSTRUMENT   1078
-#define IDC_COMBOT1INDEXCOMBO           1078
 #define IDC_EDITUNKNOWN1INSTRUMENT      1079
-#define IDC_T1SUBBANK                   1079
 #define IDC_EDITUNKNOWN2INSTRUMENT      1080
-#define IDC_COMBOT1SUBBANK              1080
 #define IDC_T1INSTRUMENTLABEL           1081
 #define IDC_COMBOT1SUBBANK2             1082
 #define IDC_T1SOUNDLABEL                1083
@@ -176,26 +158,45 @@
 #define IDC_STATICL2                    1705
 #define IDC_STATICL3                    1706
 #define IDC_BUTTONRIP                   1707
-#define IDC_BUTTONRIP2                  1707
 #define IDC_STATICSFXBANKINST           1708
-#define IDC_BUTTONRIP3                  1708
 #define IDC_COMBOPERCUSSION             1709
 #define IDC_BUTTONADDSOUND              1710
 #define IDC_BUTTONDELETESOUND           1711
-#define IDC_STATICSOUNDBANK             1712
 #define IDC_COMBOSFX                    1712
 #define IDC_BUTTONDELETESOUND2          1713
 #define IDC_BUTTONADDSOUND2             1714
 #define IDC_BUTTONIMPORT16BITRAW        1715
 #define IDC_BUTTONEXPORTRAW             1716
 #define IDC_BUTTONIMPORTPREDICTORS      1717
-#define IDC_BUTTONEXPORTRAW2            1718
 #define IDC_BUTTONEXPORTPREDITORS       1718
 #define IDC_BUTTONIMPORTSDKTOOLS        1719
 #define IDC_EDITTBLINDEX                1720
 #define IDC_CHECKRAWBATCH               1721
+#define IDC_CHECKRAWBATCH2              1722
 #define IDC_BUTTONVADPCMIMPORT          1767
 #define IDC_BUTTONVADPCMIMPORTSAMEPRED  1768
+#define IDC_EXPORTCTLTBL2               1769
+#define IDC_BUTTONSTOPSOUND             1770
+#define IDC_EDITCTL2                    1771
+#define IDC_STATICNAME                  1772
+#define IDC_CHECK1                      1773
+#define IDC_CHECKUNKNOWNEADFLAG         1774
+#define IDC_BUTTONADDPERCUSSIONBANK     1775
+#define IDC_BUTTONDELETEPERCUSSIONBANK  1776
+#define IDC_BUTTONADDSFXBANK            1777
+#define IDC_BUTTONDELETESFXBANK         1778
+#define IDC_CHECKOVERRIDET1             1779
+#define IDC_EDITFINETUNEINSTRUMENT2     1780
+#define IDC_BUTTON2                     1781
+#define IDC_T1GROUPLABEL                1782
+#define IDC_T1INDEXLABEL                1783
+#define IDC_COMBOT1INDEXCOMBO           1784
+#define IDC_T1SUBBANK                   1785
+#define IDC_COMBOT1SUBBANK              1786
+#define IDC_BUTTONRIP2                  1787
+#define IDC_BUTTONRIP3                  1788
+#define IDC_STATICSOUNDBANK             1789
+#define IDC_BUTTONEXPORTRAW2            1790
 #define ID_FILE_OPENROM                 32771
 #define ID_FILE_QUIT                    32772
 #define ID_FILE_OPENROMEXPLICIT         32773
@@ -212,9 +213,9 @@
 // 
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
-#define _APS_NEXT_RESOURCE_VALUE        131
+#define _APS_NEXT_RESOURCE_VALUE        140
 #define _APS_NEXT_COMMAND_VALUE         32782
-#define _APS_NEXT_CONTROL_VALUE         1047
+#define _APS_NEXT_CONTROL_VALUE         1791
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif

@@ -244,7 +244,6 @@ BEGIN_MESSAGE_MAP(CN64SoundListToolDlg, CDialog)
 	ON_BN_CLICKED(IDC_BUTTONADDPREV2, &CN64SoundListToolDlg::OnBnClickedButtonaddprev2)
 	ON_BN_CLICKED(IDC_BUTTONREMOVEPREV2, &CN64SoundListToolDlg::OnBnClickedButtonremoveprev2)
 	ON_BN_CLICKED(IDC_BUTTONSTOPSOUND, &CN64SoundListToolDlg::OnBnClickedButtonstopsound)
-
 	ON_EN_CHANGE(IDC_EDITBENDRANGE, &CN64SoundListToolDlg::OnEnChangeEditbendrange)
 	ON_CBN_SELCHANGE(IDC_COMBOPERCUSSION, &CN64SoundListToolDlg::OnCbnSelchangeCombopercussion)
 	ON_CBN_SELCHANGE(IDC_COMBOSFX, &CN64SoundListToolDlg::OnCbnSelchangeCombosfx)
@@ -13623,7 +13622,7 @@ CString CN64SoundListToolDlg::LoadResourceText(int resourceTextId)
 }
 void CN64SoundListToolDlg::OnEnChangeEditbendrange()
 {
-	UpdateData();
+	UpdateTextBoxes();
 }
 
 void CN64SoundListToolDlg::OnCbnSelchangeCombopercussion()
