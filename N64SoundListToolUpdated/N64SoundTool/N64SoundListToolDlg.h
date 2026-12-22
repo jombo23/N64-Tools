@@ -25,6 +25,7 @@ public:
 	enum { IDD = IDD_N64SOUNDLISTTOOL_DIALOG };
 
 	protected:
+	virtual void OnOK();
 	virtual void DoDataExchange(CDataExchange* pDX);	// DDX/DDV support
 
 

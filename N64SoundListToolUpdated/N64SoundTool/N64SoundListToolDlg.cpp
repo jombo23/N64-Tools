@@ -10235,7 +10235,12 @@ unsigned long CN64SoundListToolDlg::Flip32Bit(unsigned long inLong)
 }
 void CN64SoundListToolDlg::OnFileQuit()
 {
-	OnOK();
+	OnCancel();
+}
+
+void CN64SoundListToolDlg::OnOK()
+{
+    // Do nothing so pressing Enter doesn't close the dialog
 }
 
 BOOL CN64SoundListToolDlg::DestroyWindow()
